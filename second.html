@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+
+    <title>오감도 (烏瞰圖)</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <style>
+    @font-face {
+      font-family: "Bon";
+      src: url("https://cdn.glitch.me/22e8dfb3-b098-48cc-a35c-a40c376651b8/SourceHanSerifK-Heavy.otf?v=1739185385969")
+        format("woff");
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    body {
+      font-family: "Bon", serif;
+      display: absolute;
+    }
+
+    p {
+      display: inline;
+    }
+
+    a {
+      color: black;
+      text-decoration: none;
+    }
+
+    @keyframes slide-left {
+      from {
+        margin-left: 100%;
+      }
+
+      to {
+        margin-left: 0%;
+      }
+    }
+
+    .one {
+      animation: slide-left 2s linear;
+      position: absolute;
+      font-size: 50px;
+      display: relative;
+      font-size: 60px;
+      width: 1200px;
+      left: 30vh;
+    }
+
+    .two p {
+      animation: slide-left 2.5s linear;
+      position: absolute;
+      font-size: 60px;
+      display: relative;
+      width: 1200px;
+            left: 30vh;
+
+    }
+
+    a:hover {
+      text-shadow: 0 0 5px black;
+      color: white;
+      text-decoration: none;
+    }
+
+    a {
+      text-decoration: underline;
+      font-weight: bold;
+    }
+
+    img {
+      position: fixed;
+      left: 0px;
+      
+      height: 100%;
+    }
+  </style>
+  <body>
+    <img 
+      src="https://cdn.glitch.global/22e8dfb3-b098-48cc-a35c-a40c376651b8/wall.png?v=1740993345006"
+    />
+    <div class="one">
+      <a href="third.html">十三人의兒孩</a>
+      <p>가道路로疾走하오<br /></p>
+    </div>
+    <div class="two">
+      <p>(길은막달은골목이適當하오.)</p>
+    </div>
+
+    
+  </body>
+</html>
